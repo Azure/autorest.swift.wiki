@@ -4,7 +4,7 @@
 
 3. Unzip the toolchain from Step #2 and add to the path of WSL
 
-`$ export PATH=/path/to/Swift/usr/bin:"${PATH}"`
+    `$ export PATH=/path/to/Swift/usr/bin:"${PATH}"`
 
 4. Install swift dependencies by following https://swift.org/getting-started/#installing-swift
 
@@ -12,8 +12,8 @@
 
 6. Build autorest.swift
 
-`swift build`
+    `$ swift build`
 
 7. Run autorest.swift 
 
-`$ swift run AutorestSwift`
+    `$ swift run AutorestSwift`
