@@ -2,7 +2,9 @@
 
 2. Convert your Swagger.json to code using:
 ```
-autorest --verbose --input-file=~/Documents/swagger.json --output-folder=~/Documents/generated/sdk/NAME --namespace=NAMESPACE --use=~/repos/autorest.swift/
+autorest --verbose --input-file=~/Documents/swagger.json 
+  --output-folder=~/Documents/generated/sdk/NAME 
+  --namespace=NAMESPACE --use=~/repos/autorest.swift/
 ```
 
 3. If desired, go to the root of the generated code and run `jazzy` to generate documentation.
