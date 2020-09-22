@@ -14,4 +14,7 @@
 
 6. Add the new project to under AutorestSwiftTest
 
+7. Add a new Test Case in AutorestSwiftTest, the naming convention is {Package name created}Test.swift
+
+
 
