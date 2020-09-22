@@ -9,3 +9,9 @@
 4. cd to directory from #3 and create a xcode project using command
    
    swift build  
+
+5. Remove all other targets in the xcode project created in step 4 and only keep 1 to build the package 
+
+6. Add the new project to under AutorestSwiftTest
+
+
