@@ -16,6 +16,6 @@
 
 7. Open the `Package.swift` file for AutorestSwift and add a line to `dependencies` for the new test case. It will look like:
 
-  `.package(name: "AutoRestHeadTest", path: "./test/integration/generated/head/"),`
+    `.package(name: "AutoRestHeadTest", path: "./test/integration/generated/head/"),`
 
 8. Add a new test case in AutorestSwiftTest. The naming convention is {Package name created}Test.swift. Add your test logic to the new test case.
