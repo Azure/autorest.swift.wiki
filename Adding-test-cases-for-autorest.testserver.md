@@ -21,3 +21,5 @@
 8. Go to the Build Phases tab of the AutorestSwiftTest target and add the new test target to the Dependencies section.
 
 9. Add a new test case in AutorestSwiftTest. The naming convention is {Package name created}Test.swift. Add your test logic to the new test case.
+
+When compile AutorestSwiftTest project and you get 'AzureCore module doesn't exist' error, Go to 'Azure Core' schema and compile 'AzureCore' and then go back to AutoRestSwift and build for test.
