@@ -6,7 +6,7 @@
 
 3. The generated files will be under a new directory `{your repo}/test/integration/generated`
 
-4. Drag the folder contains the Package.swift to the XCode workspace under AutorestSwiftTest to create dependency.
+4. Drag the folder contains the Package.swift of the generated code to the XCode workspace under AutorestSwiftTest to create dependency.
 
 6. Open the `Package.swift` file for AutorestSwift and add a line to `dependencies` for the new test case. It will look like:
 
