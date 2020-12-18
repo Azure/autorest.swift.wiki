@@ -8,6 +8,8 @@
 
 4. Drag the folder containing the Package.swift of the generated code to the XCode workspace under AutorestSwiftTest to create dependency.
 
+5. In the `AutorestSwiftTest` target Build Phases, add the new test package in the section `Link Binary with Libraries`.
+
 6. Open the `Package.swift` file for AutorestSwift and add a line to `dependencies` for the new test case. It will look like:
 
     `.package(name: "AutoRestHeadTest", path: "./test/integration/generated/head/"),`
