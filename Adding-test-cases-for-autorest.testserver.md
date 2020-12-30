@@ -14,4 +14,6 @@
 
     `.package(name: "AutoRestHeadTest", path: "./test/integration/generated/head/"),`
 
-7. Add a new test case in AutorestSwiftTest. The naming convention is {Package name created}Test.swift. Add your test logic to the new test case.
+7. Also in `Package.swift`, add the name of the test package to the `.testTarget` dependencies for `AutorestSwiftTest`.
+
+8. Add a new test case in AutorestSwiftTest. The naming convention is {Package name created}Test.swift. Add your test logic to the new test case.
