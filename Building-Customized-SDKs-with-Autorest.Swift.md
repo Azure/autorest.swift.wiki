@@ -14,7 +14,7 @@ You will then need to switch to the appropriate branches for each repo:
 
 ## Step 2. Install AutoRest on your machine
 
-[Install autorest on your machine](https://github.com/Azure/autorest/blob/main/docs/installing-autorest.md).
+[Install autorest on your machine](https://github.com/Azure/autorest/blob/master/docs/installing-autorest.md).
 
 ## Step 3. Generate the Base SDK
 
