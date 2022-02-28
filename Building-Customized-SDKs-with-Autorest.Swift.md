@@ -18,7 +18,12 @@ You will then need to switch to the appropriate branches for each repo:
 
 ## Step 3. Generate the Base SDK
 
-Use the following command, updating paths as needed:
+In the `autorest.swift` repo root, run the following:
+```
+make build
+```
+
+Then run the following command, updating paths as needed:
 ```
 autorest --verbose
 --input-file=~/<PATH TO azure-rest-api-specs REPO>/specification/<PATH TO YOUR SWAGGER FILE>
