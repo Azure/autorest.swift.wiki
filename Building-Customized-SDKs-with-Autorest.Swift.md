@@ -8,13 +8,13 @@ You will need to clone the following repos to your machine:
 * [azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs) - the REST API specs (Swagger) repo.
 
 You will then need to switch to the appropriate branches for each repo:
-* autorest.swift: use the latest on the `master` branch
+* autorest.swift: use the latest on the `main` branch
 * azure-sdk-for-ios: switch to the feature branch for your service (i.e.: `feature/AzureStorageBlob`). If a feature branch doesn't exist, contact the SDK team.
-* azure-rest-api-specs: if your Swagger is already merged to `master`, use that. Often, the Swagger is a work-in-progress on a feature branch, in which case you'll need to switch to that branch.
+* azure-rest-api-specs: if your Swagger is already merged to `main`, use that. Often, the Swagger is a work-in-progress on a feature branch, in which case you'll need to switch to that branch.
 
 ## Step 2. Install AutoRest on your machine
 
-[Install autorest on your machine](https://github.com/Azure/autorest/blob/master/docs/installing-autorest.md).
+[Install autorest on your machine](https://github.com/Azure/autorest/blob/main/docs/installing-autorest.md).
 
 ## Step 3. Generate the Base SDK
 
