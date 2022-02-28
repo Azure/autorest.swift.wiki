@@ -23,9 +23,18 @@ In the `autorest.swift` repo root, run the following:
 make build
 ```
 
-Then run the following command, updating paths as needed:
+**README File**
+
+If you store some of your autorest configuration in a README file with Swift configuration, run the following, updating paths as needed:
 ```
-autorest --verbose
+autorest <PATH TO README> --output-folder=~/<PATH TO azure-sdk-for-ios REPO>/sdk/<NAMESPACE>/<SDK NAME> --swift
+```
+
+**No README File**
+
+If you don't have a readme file, run the following command, updating paths as needed:
+```
+autorest
 --input-file=~/<PATH TO azure-rest-api-specs REPO>/specification/<PATH TO YOUR SWAGGER FILE>
 --output-folder=~/<PATH TO azure-sdk-for-ios REPO>/sdk/<NAMESPACE>/<SDK NAME>
 --namespace=<SDK NAME>
