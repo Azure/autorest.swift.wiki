@@ -27,7 +27,10 @@ make build
 
 If you store some of your autorest configuration in a README file with Swift configuration, run the following, updating paths as needed:
 ```
-autorest <PATH TO README> --output-folder=~/<PATH TO azure-sdk-for-ios REPO>/sdk/<NAMESPACE>/<SDK NAME> --swift
+autorest <PATH TO README>
+--swift
+--output-folder=~/<PATH TO azure-sdk-for-ios REPO>/sdk/<NAMESPACE>/<SDK NAME>
+--use=~/<PATH to autorest.swift REPO>/
 ```
 
 **No README File**
